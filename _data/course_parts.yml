@@ -1,0 +1,14 @@
+# Group chapters into four parts in the sidebar.
+parts:
+  - title_vi: "Phần I: Sai số, Số học máy tính và Phương trình phi tuyến"
+    title_en: "Part I: Error Analysis, Floating-Point Arithmetic, and Nonlinear Equations"
+    chapters: [0, 1, 2]
+  - title_vi: "Phần II: Đại số tuyến tính số"
+    title_en: "Part II: Numerical Linear Algebra"
+    chapters: [3, 4, 5]
+  - title_vi: "Phần III: Nội suy, Xấp xỉ hàm, Đạo hàm và Tích phân số"
+    title_en: "Part III: Interpolation, Approximation, Differentiation, and Quadrature"
+    chapters: [6, 7]
+  - title_vi: "Phần IV: Phương trình vi phân và Hệ phi tuyến"
+    title_en: "Part IV: Differential Equations and Nonlinear Systems"
+    chapters: [8, 9]

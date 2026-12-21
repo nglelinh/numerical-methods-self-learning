@@ -56,7 +56,7 @@ Theo **Định lý Picard–Lindelöf**, nếu $$f$$ liên tục trên $$D$$ và
 **Định nghĩa 3.2 (Sai số chặt cụt địa phương và sai số toàn cục).** Đối với một phương pháp một bước dạng $$y_{n+1} = y_n + h \Phi(t_n, y_n; h)$$:
 - **Sai số toàn cục (global error)** tại bước $$n$$ là
   $$e_n = y(t_n) - y_n.$$
-- **Sai số chặt cụt địa phương (local truncation error, LTE)** là phần dư khi thay nghiệm đúng vào phương pháp rồi chia cho $$h$:
+- **Sai số chặt cụt địa phương (local truncation error, LTE)** là phần dư khi thay nghiệm đúng vào phương pháp rồi chia cho $$h$$:
   $$\tau_{n+1}(h) = \frac{y(t_{n+1}) - y(t_n)}{h} - \Phi(t_n, y(t_n); h).$$
   (Một số giáo trình định nghĩa sai số địa phương một bước là $$d_{n+1} = h \tau_{n+1}(h) = O(h^{p+1})$$; khi đó $$\tau_{n+1}(h) = O(h^p)$$ cho biết trực tiếp **bậc hội tụ toàn cục** $$p$$.)
 

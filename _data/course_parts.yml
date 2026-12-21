@@ -12,3 +12,6 @@ parts:
   - title_vi: "Phần IV: Phương trình vi phân và Hệ phi tuyến"
     title_en: "Part IV: Differential Equations and Nonlinear Systems"
     chapters: [8, 9]
+  - title_vi: "Đề thi"
+    title_en: "Exam Problems"
+    chapters: [10]

@@ -28,7 +28,7 @@ $$F(x, y) = \begin{pmatrix} x^2 + y^2 - 4 \\ e^x + y - 1 \end{pmatrix} = \begin{
 
 Khác với phương trình một ẩn ở Chương 2, ở đây không có khái niệm "đoạn đổi dấu" để dùng phương pháp chia đôi (bisection): một mặt cong trong $$\mathbb{R}^n$$ cắt nhau theo những hình học phức tạp. Ta cần một phương pháp có thể sử dụng thông tin đạo hàm cục bộ để phóng thẳng vào giao điểm.
 
-Xuất phát từ ước lượng thô $$(x_0, y_0) = (1.0, -1.7)$$, phương pháp Newton nhiều chiều chỉ cần đúng **4 bước lặp** để đạt độ chính xác máy tuyệt đối ($$\|F\| = 0.00$$):
+Xuất phát từ ước lượng thô $$(x_0, y_0) = (1.0, -1.7)$$, phương pháp Newton nhiều chiều chỉ cần đúng **4 bước lặp** để đạt độ chính xác máy tuyệt đối ($$\lVert F \rVert = 0.00$$):
 
 - $$k = 1$$: $$(1.0042555693, -1.7298496651)$$, $$\lVert F \rVert_2 = 1.12 \times 10^{-1}$$
 - $$k = 2$$: $$(1.0041687462, -1.7296372978)$$, $$\lVert F \rVert_2 = 9.09 \times 10^{-4}$$

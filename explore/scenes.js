@@ -17,7 +17,7 @@ window.EXPLORE_SCENES = {};
     K.block(svg, "limit-eps-delta", 66, 212, 104, 92, { label: "Error Bound", targetId: "errors-roots", go: go });
     K.block(svg, "derivative-tangent", 188, 212, 104, 92, { label: "Newton Step", targetId: "errors-roots", go: go });
     K.block(svg, "cache", 94, 344, 170, 108, { label: "FP64 Bits", targetId: "errors-roots", go: go });
-    K.mathPill(svg, 179, 498, 224, "Quadratic convergence (p = 2)", { accent: "#10b981" });
+    K.mathPill(svg, 67, 498, 224, "Quadratic convergence (p = 2)", { accent: "#10b981" });
     const c2 = K.card(svg, 343, 102, 274, 466, {
       accent: "#2563eb",
       badge: L === "en" ? "PILLAR 2 \u00b7 QUADRATURE" : "TR\u1ee4 C\u1ed8T 2 \u00b7 T\u00cdCH PH\u00c2N",
@@ -29,7 +29,7 @@ window.EXPLORE_SCENES = {};
     K.block(svg, "integral-riemann", 367, 212, 104, 92, { label: "Quadrature", targetId: "interp-quadrature", go: go });
     K.block(svg, "taylor-series", 489, 212, 104, 92, { label: "Taylor", targetId: "interp-quadrature", go: go });
     K.block(svg, "regression-fit", 395, 344, 170, 108, { label: "Cubic Spline", targetId: "interp-quadrature", go: go });
-    K.mathPill(svg, 480, 498, 224, "Simpson error: O(h\u2074)", { accent: "#2563eb" });
+    K.mathPill(svg, 368, 498, 224, "Simpson error: O(h\u2074)", { accent: "#2563eb" });
     const c3 = K.card(svg, 644, 102, 274, 466, {
       accent: "#7c3aed",
       badge: L === "en" ? "PILLAR 3 \u00b7 ODE" : "TR\u1ee4 C\u1ed8T 3 \u00b7 ODE S\u1ed0",
@@ -41,7 +41,7 @@ window.EXPLORE_SCENES = {};
     K.block(svg, "ode-phase-plane", 668, 212, 104, 92, { label: "ODE Flow", targetId: "ode-solvers", go: go });
     K.block(svg, "matrix-grid", 790, 212, 104, 92, { label: "LU / Pivot", targetId: "ode-solvers", go: go });
     K.block(svg, "pde-heat-wave", 696, 344, 170, 108, { label: "PDE Grid", targetId: "ode-solvers", go: go });
-    K.mathPill(svg, 781, 498, 224, "RK4 global error: O(h\u2074)", { accent: "#7c3aed" });
+    K.mathPill(svg, 669, 498, 224, "RK4 global error: O(h\u2074)", { accent: "#7c3aed" });
     K.connector(svg, [[316, 330], [343, 330]], { arrow: true, flow: true, color: "#10b981" });
     K.connector(svg, [[617, 330], [644, 330]], { arrow: true, flow: true, color: "#2563eb" });
     const steps = [
@@ -95,7 +95,7 @@ window.EXPLORE_SCENES = {};
       formula: "\u03b5 \u2248 2.2e-16"
     });
     K.block(svg, "cache", 102, 256, 140, 118, { label: "IEEE 754" });
-    K.mathPill(svg, 172, 428, 208, "Watch cancellation", { accent: "#10b981" });
+    K.mathPill(svg, 68, 420, 208, "Watch cancellation", { accent: "#10b981" });
     const s2 = K.card(svg, 356, 134, 248, 360, {
       accent: "#2563eb",
       badge: "STEP 02",
@@ -104,7 +104,7 @@ window.EXPLORE_SCENES = {};
       formula: "e\u2099 = (b-a)/2\u207f"
     });
     K.block(svg, "limit-eps-delta", 410, 256, 140, 118, { label: "Bracket" });
-    K.mathPill(svg, 480, 428, 208, "Always converges", { accent: "#2563eb" });
+    K.mathPill(svg, 376, 420, 208, "Always converges", { accent: "#2563eb" });
     const s3 = K.card(svg, 664, 134, 248, 360, {
       accent: "#7c3aed",
       badge: "STEP 03",
@@ -113,10 +113,10 @@ window.EXPLORE_SCENES = {};
       formula: "x - f/f'"
     });
     K.block(svg, "derivative-tangent", 718, 256, 140, 118, { label: "Tangent" });
-    K.mathPill(svg, 788, 428, 208, "p = 2 rate", { accent: "#7c3aed" });
+    K.mathPill(svg, 684, 420, 208, "p = 2 rate", { accent: "#7c3aed" });
     K.connector(svg, [[296, 314], [356, 314]], { arrow: true, flow: true, color: "#10b981" });
     K.connector(svg, [[604, 314], [664, 314]], { arrow: true, flow: true, color: "#2563eb" });
-    K.mathPill(svg, 480, 540, 560, "Bisection: guaranteed \u00b7 Newton: fast quadratic", { accent: "#10b981" });
+    K.mathPill(svg, 200, 540, 560, "Bisection: guaranteed \u00b7 Newton: fast quadratic", { accent: "#10b981" });
     const steps = [
       {
             "ch": "01",
@@ -168,7 +168,7 @@ window.EXPLORE_SCENES = {};
       formula: "f \u2248 \u2211 f\u207d\u1d4f\u207ex\u1d4f/k!"
     });
     K.block(svg, "taylor-series", 102, 256, 140, 118, { label: "Taylor" });
-    K.mathPill(svg, 172, 428, 208, "Local error term", { accent: "#10b981" });
+    K.mathPill(svg, 68, 420, 208, "Local error term", { accent: "#10b981" });
     const s2 = K.card(svg, 356, 134, 248, 360, {
       accent: "#2563eb",
       badge: "STEP 02",
@@ -177,7 +177,7 @@ window.EXPLORE_SCENES = {};
       formula: "Avoid Runge"
     });
     K.block(svg, "regression-fit", 410, 256, 140, 118, { label: "Spline" });
-    K.mathPill(svg, 480, 428, 208, "Piecewise cubic", { accent: "#2563eb" });
+    K.mathPill(svg, 376, 420, 208, "Piecewise cubic", { accent: "#2563eb" });
     const s3 = K.card(svg, 664, 134, 248, 360, {
       accent: "#7c3aed",
       badge: "STEP 03",
@@ -186,10 +186,10 @@ window.EXPLORE_SCENES = {};
       formula: "O(h\u2074)"
     });
     K.block(svg, "integral-riemann", 718, 256, 140, 118, { label: "Simpson" });
-    K.mathPill(svg, 788, 428, 208, "High accuracy", { accent: "#7c3aed" });
+    K.mathPill(svg, 684, 420, 208, "High accuracy", { accent: "#7c3aed" });
     K.connector(svg, [[296, 314], [356, 314]], { arrow: true, flow: true, color: "#10b981" });
     K.connector(svg, [[604, 314], [664, 314]], { arrow: true, flow: true, color: "#2563eb" });
-    K.mathPill(svg, 480, 540, 560, "Trapezoid O(h\u00b2) \u2192 Simpson O(h\u2074) \u2192 Gauss", { accent: "#2563eb" });
+    K.mathPill(svg, 200, 540, 560, "Trapezoid O(h\u00b2) \u2192 Simpson O(h\u2074) \u2192 Gauss", { accent: "#2563eb" });
     const steps = [
       {
             "ch": "02",
@@ -241,7 +241,7 @@ window.EXPLORE_SCENES = {};
       formula: "PA = LU"
     });
     K.block(svg, "matrix-grid", 102, 256, 140, 118, { label: "LU Solver" });
-    K.mathPill(svg, 172, 428, 208, "Partial pivoting", { accent: "#10b981" });
+    K.mathPill(svg, 68, 420, 208, "Partial pivoting", { accent: "#10b981" });
     const s2 = K.card(svg, 356, 134, 248, 360, {
       accent: "#2563eb",
       badge: "STEP 02",
@@ -250,7 +250,7 @@ window.EXPLORE_SCENES = {};
       formula: "O(h\u2074) error"
     });
     K.block(svg, "ode-phase-plane", 410, 256, 140, 118, { label: "RK4 Flow" });
-    K.mathPill(svg, 480, 428, 208, "Stable trajectory", { accent: "#2563eb" });
+    K.mathPill(svg, 376, 420, 208, "Stable trajectory", { accent: "#2563eb" });
     const s3 = K.card(svg, 664, 134, 248, 360, {
       accent: "#7c3aed",
       badge: "STEP 03",
@@ -259,10 +259,10 @@ window.EXPLORE_SCENES = {};
       formula: "CFL condition"
     });
     K.block(svg, "pde-heat-wave", 718, 256, 140, 118, { label: "Finite Diff" });
-    K.mathPill(svg, 788, 428, 208, "Heat / Wave", { accent: "#7c3aed" });
+    K.mathPill(svg, 684, 420, 208, "Heat / Wave", { accent: "#7c3aed" });
     K.connector(svg, [[296, 314], [356, 314]], { arrow: true, flow: true, color: "#10b981" });
     K.connector(svg, [[604, 314], [664, 314]], { arrow: true, flow: true, color: "#2563eb" });
-    K.mathPill(svg, 480, 540, 560, "Stiff ODEs require implicit solvers (BDF)", { accent: "#7c3aed" });
+    K.mathPill(svg, 200, 540, 560, "Stiff ODEs require implicit solvers (BDF)", { accent: "#7c3aed" });
     const steps = [
       {
             "ch": "03",

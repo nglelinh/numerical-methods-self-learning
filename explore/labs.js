@@ -4,24 +4,14 @@
   const GROUPS = [
   {
     "title": {
-      "vi": "Interactive Math & CS Visual Lab",
-      "en": "Interactive Math & CS Visual Lab"
+      "vi": "CS Visual Lab",
+      "en": "CS Visual Lab"
     },
     "items": [
       {
         "vi": "Số dấu phẩy động (IEEE 754)",
         "en": "Floating Point (IEEE 754)",
         "url": "https://cs-visual-lab.vercel.app/modules/1-6-floating-point"
-      },
-      {
-        "vi": "Interactive Math — Root & ODEs",
-        "en": "Interactive Math — Root & ODEs",
-        "url": "https://github.com/nglelinh/interactive_math"
-      },
-      {
-        "vi": "Interactive Math — Linear Algebra",
-        "en": "Interactive Math — Linear Algebra",
-        "url": "https://github.com/nglelinh/interactive_math/tree/main/linear-algebra"
       }
     ]
   }
